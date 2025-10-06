@@ -16,9 +16,6 @@ This setup forms the foundation for automating server management tasks using Ans
 
 ---
 
-
----
-
 ## 🗂️ Project Tasks Overview
 | Task | Description |
 |------|--------------|
